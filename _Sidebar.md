@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [Web flasher](https://steitec.github.io/t-linux/)
 - [[First start|First-Start]]
 - [[Keys and trackball|Keys-and-Trackball]]
 - [[Menu]]

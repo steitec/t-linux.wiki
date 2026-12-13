@@ -19,7 +19,8 @@ Not supported: LoRa, the microphone, music, GPS.
 
 ## Pages
 
-- [[Installation]] – build the image, write it, update
+- **[Web flasher](https://steitec.github.io/t-linux/)** – install T-Linux from the browser
+- [[Installation]] – web flasher, esptool, update, building
 - [[First start|First-Start]] – login, password, WiFi
 - [[Keys and trackball|Keys-and-Trackball]] – every key, also with LilyGO's keyboard firmware
 - [[Menu]] – settings and your own programs
@@ -32,4 +33,4 @@ Not supported: LoRa, the microphone, music, GPS.
 - [[Troubleshooting]]
 - [[Changelog]] – all versions and their changes
 
-There is no finished image to download yet. You build it yourself, see [[Installation]].
+**[Install T-Linux from the browser](https://steitec.github.io/t-linux/)** with Chrome or Edge, or see [[Installation]] for the other ways.
