@@ -31,6 +31,11 @@ how both share the chip.
 `build/reproduce.sh` builds everything from fixed sources in a container, see [[Installation]]. The sources have to be
 committed. More is in [build/README.md](https://github.com/steitec/t-linux/blob/main/build/README.md).
 
+## Versions
+
+T-Linux has its own versions, see the [[Changelog]]. How to make a new one is in
+[DEVELOPMENT.md](https://github.com/steitec/t-linux/blob/main/DEVELOPMENT.md#versions).
+
 ## Tests
 
 They run on the computer, without a T-Deck:

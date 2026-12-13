@@ -48,4 +48,5 @@ In a script, `my-script || beep error` beeps when something went wrong.
 | `sd` | [SD card](SD-Card) |
 | `remote-login`, `web-server`, `ble-prov` | [[Network]] |
 | `session`, `crontab`, `micropython` | [[Programming]] |
+| `cat /usr/share/t-linux/version` | the version of T-Linux |
 | `bootlog verbose` | kernel messages on the display after the start too |

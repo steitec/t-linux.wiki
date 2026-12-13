@@ -12,5 +12,6 @@
 - [[Screenshots]]
 - [[Development]]
 - [[Troubleshooting]]
+- [[Changelog]]
 
 [Repository](https://github.com/steitec/t-linux)

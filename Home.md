@@ -30,5 +30,6 @@ Not supported: LoRa, the microphone, music, GPS.
 - [[Screenshots]] – pictures of the display
 - [[Development]] – build, layout, tests
 - [[Troubleshooting]]
+- [[Changelog]] – all versions and their changes
 
 There is no finished image to download yet. You build it yourself, see [[Installation]].

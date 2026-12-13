@@ -1,0 +1,62 @@
+# Changelog
+
+The versions of T-Linux. What came before is in
+[CHANGELOG-BASE.md](https://github.com/steitec/t-linux/blob/main/CHANGELOG-BASE.md).
+
+## 0.1.0 (not released yet)
+
+The first version: Linux-on-esp32-S3 0.9.1, made for the LilyGO T-Deck.
+
+### Display
+
+- Console with 53 x 23 characters, login on the display
+- Kernel messages and start scripts are visible during the start, then a picture
+  above the login
+- Status line with time, WiFi and battery
+- Brightness in 16 steps; the screen goes off after a while and a click on the
+  trackball switches it on again
+
+### Keyboard, trackball, touch
+
+- Keyboard with Ctrl, Esc, Tab, Delete and the symbols that are not printed on
+  it. Works with T-Keyboard and with LilyGO's firmware, old and new
+- Key light: ALT+B, switches off together with the screen
+- Trackball: arrow keys and Enter. Held it opens the menu, together with a key
+  it is Ctrl, Tab or Esc
+- Touchscreen, used by the menu
+
+### Menu
+
+- WiFi, screen, brightness, key light, beep, power off
+- Starts programs; the list can be changed in `/etc/menu.conf`
+
+### Sound
+
+- `beep` for scripts, the bell of the console and the end of the start, in two
+  volumes
+
+### SD card
+
+- Cards with FAT appear as `/media` by themselves
+- `sd setup` puts `/home` on the card
+
+### Power
+
+- Level and voltage of the battery: `battery`
+- `poweroff` is deep sleep; a click on the trackball starts the T-Deck again
+- `wifi off` switches the radio off, WiFi and Bluetooth
+
+### System
+
+- Login 7 seconds earlier than in the first builds for the T-Deck, after about
+  19 seconds
+- Fixed: programs did not start any more once files in the cache had filled the
+  memory
+- The time zone is Central Europe from the start
+
+### On the computer
+
+- `build/screenshot.py` takes pictures of the display over SSH
+- Manual, wiki, and all documents in English
+- Removed: ready-made images and scripts for other boards, the experiments with
+  Neovim and CPython
