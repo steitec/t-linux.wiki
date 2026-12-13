@@ -3,7 +3,7 @@
 T-Linux is Linux for the **LilyGO T-Deck**. It runs natively on the ESP32-S3, without an emulator, and uses the
 display, keyboard, trackball, touchscreen, SD card, battery and speaker of the T-Deck.
 
-<img src="images/t-deck-boot.gif" alt="T-Linux starts on the T-Deck" width="360">
+<img src="images/t-deck-boot.gif" alt="T-Linux starts on the T-Deck" width="420">
 
 ## Features
 
