@@ -33,6 +33,37 @@ The settings are kept over a restart. Most of them need `root`.
 
 In a script, `my-script || beep error` beeps when something went wrong.
 
+## Programs over WiFi
+
+`app` installs small programs without flashing. It comes with the version after 0.1.0.
+
+| Command | Does |
+|---|---|
+| `app search` | what there is: `lua`, `ncdu` and the file manager `nnn` so far |
+| `app search file` | look for a word in names and descriptions |
+| `app install nnn` | install it, or bring it to the newest version |
+| `app list` | what is installed, and whether there is something newer |
+| `app remove nnn` | remove it |
+
+`install` and `remove` need `root`, everybody can run the programs. After the first one log in again, then
+the name is enough. The programs are in `/home/apps` and survive an update. When one does not start, memory
+is short: close something else first.
+
+## GPS
+
+Only the T-Deck Plus has a GPS receiver. `gps` comes with the version after 0.1.0.
+
+| Command | Does |
+|---|---|
+| `gps` | position, altitude, speed, satellites and time; `q` ends it |
+| `gps position` | wait up to a minute for a position and print latitude, longitude and altitude in meters |
+| `gps position 300` | wait up to 300 seconds |
+| `gps time` | set the clock without a network, as `root` |
+| `gps raw` | what the receiver says (NMEA) |
+
+It needs a view of the sky, inside a house there is often no position. South and west are negative. One
+program at a time can use the receiver. `gps` is also in the [[Menu]] under Programs.
+
 ## Power
 
 | Command | Does |

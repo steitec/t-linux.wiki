@@ -25,7 +25,7 @@ Not supported: LoRa, the microphone, music.
 - [[First start|First-Start]] – login, password, WiFi
 - [[Keys and trackball|Keys-and-Trackball]] – every key, also with LilyGO's keyboard firmware
 - [[Menu]] – settings and your own programs
-- [[Commands]] – `wifi`, `display`, `battery`, `beep` and more
+- [[Commands]] – `wifi`, `display`, `battery`, `beep`, `app`, `gps` and more
 - [[SD card|SD-Card]] – files for other computers, and `/home` on the card
 - [[Network]] – SSH, copying files, web page, WiFi from a phone
 - [[Programming]] – MicroPython, shell scripts, tasks at fixed times
