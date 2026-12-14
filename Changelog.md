@@ -7,12 +7,16 @@ The versions of T-Linux. What came before is in
 
 - New: `app` installs programs over WiFi. The first ones are `lua`, `ncdu` and
   the file manager `nnn`
+- New: `gps` shows position, speed and time on a T-Deck Plus, and sets the clock
+  without a network
 - Fixed: `curl` hung on sites with an RSA certificate, GitHub Pages among them
 - Fixed: `curl` needs less memory in one piece
 - Fixed: a kernel message about memory was printed into the middle of a running
   program. It is in `dmesg` only now
 - Fixed: logging in and `bash` failed when memory was short. `bash` does
   without blocks of 128 KB now
+- Fixed: functions of `bash` that call themselves too often overwrote the memory of
+  others. They end with an error now
 - `app` tries again when memory is short, and says so if that was the reason
 
 ## 0.1.0 - 2026-12-13

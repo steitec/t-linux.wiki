@@ -14,8 +14,9 @@ display, keyboard, trackball, touchscreen, SD card, battery and speaker of the T
 - **`/home` on the SD card**, if you like.
 - **Saves battery:** the screen goes off after a while, and `poweroff` really switches off.
 - **Beep** for your scripts.
+- **GPS** on a T-Deck Plus: `gps` shows position, speed and time.
 
-Not supported: LoRa, the microphone, music, GPS.
+Not supported: LoRa, the microphone, music.
 
 ## Pages
 
