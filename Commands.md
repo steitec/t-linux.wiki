@@ -56,12 +56,13 @@ Only the T-Deck Plus has a GPS receiver. `gps` comes with the version after 0.1.
 | Command | Does |
 |---|---|
 | `gps` | position, altitude, speed, satellites and time; `q` ends it |
-| `gps position` | wait up to a minute for a position and print latitude, longitude and altitude in meters |
-| `gps position 300` | wait up to 300 seconds |
+| `gps position` | wait up to 5 minutes for a position and print latitude, longitude and altitude in meters |
+| `gps position 600` | wait up to 600 seconds |
 | `gps time` | set the clock without a network, as `root` |
 | `gps raw` | what the receiver says (NMEA) |
 
-It needs a view of the sky, inside a house there is often no position. South and west are negative. One
+Put the T-Deck under the open sky or at a window, the display up, and let it lie still: the first position can
+take up to 10 minutes. Inside a house there is often none. South and west are negative. One
 program at a time can use the receiver. `gps` is also in the [[Menu]] under Programs.
 
 ## Power
