@@ -34,4 +34,4 @@ Not supported: LoRa, the microphone, music.
 - [[Troubleshooting]]
 - [[Changelog]] – all versions and their changes
 
-**[Install T-Linux from the browser](https://steitec.github.io/t-linux/)** with Chrome or Edge, or see [[Installation]] for the other ways.
+**[Install T-Linux from the browser](https://steitec.github.io/t-linux/)** with Chrome, Edge or Firefox (151 or newer), or see [[Installation]] for the other ways.

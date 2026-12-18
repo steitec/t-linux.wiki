@@ -6,7 +6,7 @@
 
 ## Web flasher
 
-You need Chrome or Edge on a desktop computer.
+You need Chrome, Edge or Firefox (151 or newer) on a desktop computer.
 
 1. Switch the T-Deck off.
 2. Hold the trackball down and switch it on. The screen stays dark.
