@@ -15,7 +15,7 @@ From your computer:
 ssh root@192.168.1.50
 ```
 
-The first connection takes a few seconds.
+The first connection takes a few seconds. Four sessions at the same time are possible, one more is turned away.
 
 | Command | Does |
 |---|---|
