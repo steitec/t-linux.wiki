@@ -30,14 +30,16 @@ esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 921600 write_flash 0x0 t-linux-vX.Y
 An update replaces Linux and its programs and keeps your settings, WiFi and files. End T-Linux with `poweroff` first.
 Then use the power switch: off, hold the trackball, on.
 
-Click **Update T-Linux** in the web flasher, or write three files of the release with esptool:
+Click **Update T-Linux** in the web flasher, or write four files of the release with esptool:
 
 ```sh
-esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 921600 write_flash 0x10000 t-linux-vX.Y.Z-firmware.bin \
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 921600 write_flash 0x0 t-linux-vX.Y.Z-bootloader.bin \
+    0x10000 t-linux-vX.Y.Z-firmware.bin \
     0x140000 t-linux-vX.Y.Z-linux.bin 0x540000 t-linux-vX.Y.Z-rootfs.bin
 ```
 
-The start scripts in `/etc/init.d` belong to your settings and stay the old ones.
+The first start after an update brings the files in `/etc` up to date. What you changed or deleted there stays as it
+is, and so do WiFi and passwords. The messages of the start name each file; `cat /run/boot.log` shows them again.
 
 ## Build it yourself
 

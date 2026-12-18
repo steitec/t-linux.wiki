@@ -1,6 +1,6 @@
 # First start
 
-The start takes about 20 seconds. A short high beep says that the login is ready.
+The start takes about 12 seconds. A short high beep says that the login is ready.
 
 1. Type `root`, then the password `changeme123`. The password does not appear while you type.
 2. Choose a new password.

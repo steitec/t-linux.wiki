@@ -8,7 +8,7 @@ display, keyboard, trackball, touchscreen, SD card, battery and speaker of the T
 ## Features
 
 - **Linux 7.2.4** with Bash, MicroPython, nano, GNU Make, curl, SSH and cron.
-- **Login after about 20 seconds**, with the messages of the start on the display.
+- **Login after about 12 seconds**, with the messages of the start on the display.
 - **Menu** for settings and programs, by touch or trackball.
 - **All keys a shell needs:** Ctrl, Tab, Esc, arrows and the symbols that are not printed on the keyboard.
 - **`/home` on the SD card**, if you like.
