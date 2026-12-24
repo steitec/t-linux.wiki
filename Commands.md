@@ -39,7 +39,7 @@ In a script, `my-script || beep error` beeps when something went wrong.
 
 | Command | Does |
 |---|---|
-| `app search` | what there is: `lua`, `ncdu` and the file manager `nnn` so far |
+| `app search` | what there is: `lua`, `ncdu`, the file manager `nnn` and the chat client `irc` so far |
 | `app search file` | look for a word in names and descriptions |
 | `app install nnn` | install it, or bring it to the newest version |
 | `app list` | what is installed, and whether there is something newer |
@@ -48,6 +48,22 @@ In a script, `my-script || beep error` beeps when something went wrong.
 `install` and `remove` need `root`, everybody can run the programs. After the first one log in again, then
 the name is enough. The programs are in `/home/apps` and survive an update. When one does not start, memory
 is short: close something else first.
+
+## Chat
+
+`app install irc` brings a small IRC client. The first start asks for server,
+name, password and channels; `irc setup` asks again. The settings are in `~/.irc`.
+The connection is encrypted, and the date has to be right for that.
+
+| Key or command | Does |
+|---|---|
+| roll up, down | scrolls |
+| roll left, right | the next window, while nothing is typed |
+| SYM + Space (Tab) | goes to the window with news, or completes a name |
+| ALT + P, ALT + N | older and newer input |
+| `/join #channel`, `/close` | enters and leaves a channel |
+| `/msg name text` | a message to one person |
+| `/help`, `/quit` | all commands, the end |
 
 ## GPS
 
