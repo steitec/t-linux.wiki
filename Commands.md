@@ -40,7 +40,7 @@ In a script, `my-script || beep error` beeps when something went wrong.
 
 | Command | Does |
 |---|---|
-| `app search` | what there is: `lua`, `ncdu`, the file manager `nnn` and the chat client `irc` so far |
+| `app search` | what there is: `lua`, `ncdu`, the file manager `nnn`, the chat client `irc` and the text browser `web` so far |
 | `app search file` | look for a word in names and descriptions |
 | `app install nnn` | install it, or bring it to the newest version |
 | `app list` | what is installed, and whether there is something newer |
@@ -65,6 +65,29 @@ The connection is encrypted, and the date has to be right for that.
 | `/join #channel`, `/close` | enters and leaves a channel |
 | `/msg name text` | a message to one person |
 | `/help`, `/quit` | all commands, the end |
+
+## Web
+
+`app install web` brings a small text browser. `web` shows a search and the kept
+pages, `web example.com` opens a page, `web "some words"` searches.
+
+| Key | Does |
+|---|---|
+| roll up, down | scrolls |
+| roll left, right | the link before, the next link or field |
+| click | opens the link, fills the field |
+| a number, then Enter | the link with that number |
+| Space, `-` | a page down, up |
+| `b` or Backspace | back |
+| `g` | an address, or words to search for |
+| `/`, `n` | finds on the page, again |
+| `h` | the next heading, past the menus of a page |
+| `m`, `s` | keeps the page, shows the kept ones |
+| `?`, `q` | all keys, the end |
+
+There are no pictures and no JavaScript, so some sites stay empty. "open" at the
+bottom means that the connection is not encrypted. Very long pages are cut when
+the memory is full. `web -d example.com` prints the text of a page, for scripts.
 
 ## GPS
 
