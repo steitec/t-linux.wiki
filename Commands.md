@@ -29,7 +29,8 @@ The settings are kept over a restart. Most of them need `root`.
 | `beep` | a tone |
 | `beep 880 200` | 880 Hz for 200 milliseconds |
 | `beep error` | two low tones |
-| `beep volume low` | `off`, `low` or `high`; also for the beep of the start |
+| `beep ready` | three rising tones, as at the start |
+| `beep volume low` | `off`, `low` or `high`; also for the tones of the start |
 
 In a script, `my-script || beep error` beeps when something went wrong.
 

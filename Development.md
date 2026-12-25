@@ -7,7 +7,7 @@ Xtensa Linux work of [Max Filippov](https://github.com/jcmvbkbc).
 
 | Path | What is there |
 |---|---|
-| `new-files/board/espressif/esp32s3/patches/linux/` | the kernel patches; 0063 to 0084 are for the T-Deck |
+| `new-files/board/espressif/esp32s3/patches/linux/` | the kernel patches; 0063 to 0091 are for the T-Deck |
 | `new-files/board/espressif/esp32s3/rootfs_overlay/` | start scripts and commands such as `wifi`, `sd`, `display` |
 | `experiments/mmu-poc/programs/` | programs in C: `tmenu` (menu), `statusbar`, `beep` |
 | `build/` | the build and the tests |
