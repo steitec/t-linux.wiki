@@ -50,11 +50,21 @@ In a script, `my-script || beep error` beeps when something went wrong.
 the name is enough. The programs are in `/home/apps` and survive an update. When one does not start, memory
 is short: close something else first.
 
+| `nnn`, the file manager | `ncdu`, what takes the space |
+|---|---|
+| <img src="images/app-nnn.png" alt="nnn shows a directory" width="320"> | <img src="images/app-ncdu.png" alt="ncdu shows the sizes below /usr" width="320"> |
+
+| `lua`, the programming language | |
+|---|---|
+| <img src="images/app-lua.png" alt="A few lines typed into lua" width="320"> | More about `irc` and `web` is below. |
+
 ## Chat
 
 `app install irc` brings a small IRC client. The first start asks for server,
 name, password and channels; `irc setup` asks again. The settings are in `~/.irc`.
 The connection is encrypted, and the date has to be right for that.
+
+<img src="images/app-irc.png" alt="A channel in irc, with example messages" width="320">
 
 | Key or command | Does |
 |---|---|
@@ -70,6 +80,10 @@ The connection is encrypted, and the date has to be right for that.
 
 `app install web` brings a small text browser. `web` shows a search and the kept
 pages, `web example.com` opens a page, `web "some words"` searches.
+
+| The first page | An article of Wikipedia |
+|---|---|
+| <img src="images/app-web.png" alt="The first page of web with the search" width="320"> | <img src="images/app-web-page.png" alt="The article about the ESP32 in web" width="320"> |
 
 | Key | Does |
 |---|---|
